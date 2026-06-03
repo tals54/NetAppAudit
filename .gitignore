@@ -1,0 +1,19 @@
+# Elasticsearch and Kibana binaries — download from https://www.elastic.co/downloads
+elasticsearch-*.zip
+kibana-*.zip
+
+# Extracted directories (created by install script)
+elasticsearch-*/
+kibana-*/
+
+# Pre-downloaded pip wheels — pip installs from requirements.txt instead
+pip_wheels/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Windows
+Thumbs.db
+desktop.ini
